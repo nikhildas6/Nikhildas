@@ -1,0 +1,93 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  --bg-dark: #f1f5f9;
+  --bg-card: #ffffff;
+  --cyber-cyan: #0284c7;
+  --cyber-blue: #2563eb;
+  --cyber-purple: #7c3aed;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-sans), 'Inter', sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom Cyber Scrollbar for Light Mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0284c7, #7c3aed);
+  border-radius: 4px;
+}
+
+/* Cyber Grid Lines for Light Mode */
+.cyber-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(2, 132, 199, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 132, 199, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Text Glow Effects for Light Mode */
+.text-glow-cyan {
+  text-shadow: 0 0 15px rgba(2, 132, 199, 0.3), 0 0 25px rgba(2, 132, 199, 0.15);
+}
+.text-glow-purple {
+  text-shadow: 0 0 15px rgba(124, 58, 237, 0.3), 0 0 25px rgba(124, 58, 237, 0.15);
+}
+
+.glow-box-cyan {
+  box-shadow: 0 4px 20px rgba(2, 132, 199, 0.15), inset 0 0 15px rgba(2, 132, 199, 0.05);
+  border: 1px solid rgba(2, 132, 199, 0.3);
+}
+
+.glow-box-purple {
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.15), inset 0 0 15px rgba(124, 58, 237, 0.05);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+/* Light Glassmorphism Panel */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(2, 132, 199, 0.2);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-panel-hover:hover {
+  background: #ffffff;
+  border-color: rgba(2, 132, 199, 0.5);
+  box-shadow: 0 10px 30px rgba(2, 132, 199, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Animated Data Flow Pulse */
+@keyframes dataPulse {
+  0% { offset-distance: 0%; opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
